@@ -88,6 +88,7 @@ header{background:var(--navy);color:#fff;}
 .materia-corpo{margin-bottom:20px;}
 .materia-figura{margin:0;}
 .materia-legenda-foto{font-size:12.5px;color:#777;margin:2px 0 0;line-height:1.4;}
+.materia-corpo blockquote.citacao{margin:26px 0;padding:6px 0 6px 18px;border-left:4px solid var(--orange);font-size:19px;font-weight:600;font-style:italic;color:var(--navy);line-height:1.45;}
 .materia-corpo h2.intertitulo{font-size:21px;font-weight:800;color:var(--navy);margin:30px 0 12px;line-height:1.3;}
 .materia-linha-fina{font-size:18px;font-weight:400;color:#555;line-height:1.45;margin:0 0 14px;}
 .nota-rodape{font-size:12px;color:var(--muted);margin:-8px 0 30px;font-style:italic;}
@@ -210,6 +211,13 @@ var partes = iso.split('-');
 if(partes.length !== 3) return iso;
 return partes[2] + '/' + partes[1] + '/' + partes[0];
 }
+function formatarInline(s){
+  return escapeHtml(s)
+    .replace(/\*\*\*(.+?)\*\*\*/g,'<strong><em>$1</em></strong>')
+    .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')
+    .replace(/__(.+?)__/g,'<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g,'<em>$1</em>');
+}
 function escapeHtml(str){
 var div = document.createElement('div');
 div.textContent = str || '';
@@ -248,8 +256,9 @@ relacionadas = relacionadas.concat(extras).slice(0, 4);
 var meio = Math.max(1, Math.floor(paragrafos.length / 2));
 function paragrafoHtml(p){
 var t = p.trim();
-if(/^##\s+/.test(t)) return '<h2 class="intertitulo">' + escapeHtml(t.replace(/^##\s+/, '')) + '</h2>';
-return '<p>' + escapeHtml(p) + '</p>';
+if(/^##\s+/.test(t)) return '<h2 class="intertitulo">' + formatarInline(t.replace(/^##\s+/, '')) + '</h2>';
+if(/^>\s*/.test(t)) return '<blockquote class="citacao">' + formatarInline(t.replace(/^>\s*/, '')) + '</blockquote>';
+return '<p>' + formatarInline(p) + '</p>';
 }
 var antesHtml = paragrafos.slice(0, meio).map(paragrafoHtml).join('');
 var depoisHtml = paragrafos.slice(meio).map(paragrafoHtml).join('');
