@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-26-alerta-vermelho-calor-paulinia-fim-de-semana",
+    "data": "2026-12-26",
+    "escopo": "paulinia",
+    "tag": "Clima",
+    "selo": "confirmado",
+    "titulo": "Paulínia segue em alerta vermelho de calor, com chance de temporal no domingo",
+    "linha_fina": "Máximas ficam perto dos 35°C no fim de semana; aviso do Inmet vale até segunda-feira (28)",
+    "resumo": "Máximas ficam perto dos 35°C no fim de semana; aviso do Inmet vale até segunda-feira (28).",
+    "texto_completo": "O último fim de semana do ano será de calor forte em Paulínia. A cidade está entre os 496 municípios paulistas sob aviso de \"grande perigo\" do Inmet, válido até as 18h de segunda. Esse nível indica temperaturas 5°C acima da média por mais de cinco dias.\n\n## Sábado (26)\n\nO Inmet projeta mínima de 23°C e máxima de 35°C, mas há previsões de até 39°C. O sol predomina, e a Defesa Civil estadual não descarta temporais isolados entre a tarde e a noite.\n\n## Domingo (27)\n\nOs termômetros vão de 22°C a 35°C, com 74% de chance de chuva. As pancadas, com trovoadas, são mais prováveis a partir das 15h, e as rajadas podem chegar a 37 km/h. Uma frente pode aliviar o calor até segunda, mas o abafamento tende a continuar.\n\n## Cuidados\n\nBeba água mesmo sem sede, evite o sol das 10h às 16h e redobre a atenção com crianças e idosos. Em emergências, a Defesa Civil atende pelo 199.",
+    "foto": "https://raw.githubusercontent.com/Carriel-maker/rede-diz-paulinia/main/imagens-editadas/previsao-calor-paulinia-20261226.jpg",
+    "foto_credito": "Arte: Rede Diz",
+    "fonte_nome": "Rede Diz",
+    "fonte_url": "",
+    "destaque_manual": true,
+    "destaque_ate": "2026-12-27"
+  },
+  {
+    "id": "2026-12-26-paulinense-estreia-copinha-ingresso-gratuito",
+    "data": "2026-12-26",
+    "escopo": "paulinia",
+    "tag": "Esporte",
+    "selo": "confirmado",
+    "titulo": "Paulinense estreia na Copinha em casa, e torcida precisa reservar ingresso gratuito",
+    "linha_fina": "Time de Paulínia encara o São José-RS no domingo, 3 de janeiro, às 12h45, no Luís Perissinotto",
+    "resumo": "Time de Paulínia encara o São José-RS no domingo, 3 de janeiro, às 12h45, no Luís Perissinotto.",
+    "texto_completo": "O Sporting Club Paulinense disputa pela primeira vez a Copa São Paulo de Futebol Júnior e começa a campanha diante da própria torcida. A partida contra o São José-RS abre o Grupo 16, sediado em Paulínia.\n\nA entrada é gratuita, mas exige reserva. O cadastro é feito em fpf.soudaliga.com.br e inclui reconhecimento facial. Depois, basta escolher o jogo, no setor da torcida mandante, e levar o QR Code no celular. Cada conta reserva para até cinco pessoas, todas cadastradas.\n\n## Jogos em Paulínia\n\n**3/1, domingo:** Paulinense x São José-RS (12h45) e Avaí x Noroeste (15h)\n\n**6/1, quarta:** Paulinense x Noroeste (12h45) e São José-RS x Avaí (15h)\n\n**9/1, sábado:** Noroeste x São José-RS (12h45) e Paulinense x Avaí (15h)\n\n## Caminho até o mata-mata\n\nPassam de fase os dois primeiros da chave. O Paulinense chega embalado: venceu o Paulista Sub-20 da Série B em 2025 e a Paulínia Cup em 2026.\n\nO torneio reúne 128 clubes e termina em 25 de janeiro. Os jogos passam ao vivo no canal do Paulistão no YouTube.",
+    "foto": "https://raw.githubusercontent.com/Carriel-maker/rede-diz-paulinia/main/imagens-editadas/copinha-perissinotto-paulinia-20261226.jpg",
+    "foto_credito": "",
+    "fonte_nome": "Rede Diz",
+    "fonte_url": ""
+  },
+  {
     "id": "2026-12-26-tregua-de-natal-entre-ucrania-e",
     "data": "2026-12-26",
     "escopo": "brasil",
